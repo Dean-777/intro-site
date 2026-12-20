@@ -1,6 +1,6 @@
 body {
     font-family: sans-serif;
-    max-width: 600px;
+    max-width: 900px;
     margin: 0 auto;
     padding: 20px;
     line-height: 1.6;
@@ -14,7 +14,6 @@ section {
   border: 1px solid #ddd;
   border-radius: 8px;
   padding: 16px;
-  margin-bottom: 16px;
 }
 
 footer{
@@ -45,4 +44,15 @@ nav a {
 nav a:hover {
   background: #2b5fd9;
   color: white;
+}
+
+main {
+  display: grid;
+  gap: 16px;
+}
+
+@media (min-width: 700px) {
+  main {
+    grid-template-columns: 1fr 1fr;
+  }
 }
