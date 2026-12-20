@@ -1,0 +1,28 @@
+body {
+    font-family: sans-serif;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+h1 {
+  color: #2b5fd9;
+}
+
+section {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+footer{
+  color: #666;
+  font-size: 14px;
+  margin-top: 24px;
+}
+
+.intro {
+  font-size: 20px;
+  color: #555;
+}
